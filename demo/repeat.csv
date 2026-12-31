@@ -1,0 +1,7 @@
+request_id,cohort,status,latency_ms
+q1,short,ok,101
+q2,short,ok,60
+q3,short,ok,102
+q4,long,ok,85
+q5,long,timeout,200
+q6,long,ok,138
